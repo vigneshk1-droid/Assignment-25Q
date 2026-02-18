@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Register</h2>
+
+  <!-- Q24 — progress bar -->
+  <div class="progress-wrap">
+    <label>Form Completion: <span id="pct">0%</span></label>
+    <progress id="formProgress" value="0" max="100"></progress>
+  </div>
+
+  <!-- Q25 — prevent default -->
+  <form id="regForm" onsubmit="handleSubmit(event)">
+
+    <!-- Q16 — fieldset: Personal Info -->
+    <fieldset>
+      <legend>Personal Info</legend>
+
+      <!-- Q1 — required text -->
+      <label>Full Name *</label>
+      <input type="text" id="username" name="username" required placeholder="Jane Doe">
+
+      <!-- Q2 — email format -->
+      <label>Email *</label>
+      <input type="email" id="email" name="email" required placeholder="jane@example.com">
+
+      <!-- Q4 — radio checked by default -->
+      <label>Gender</label>
+      <div class="radio-group">
+        <label><input type="radio" name="gender" value="male" checked> Male</label>
+        <label><input type="radio" name="gender" value="female"> Female</label>
+        <label><input type="radio" name="gender" value="other"> Other</label>
+      </div>
+    </fieldset>
+
+    <!-- Q16 — fieldset: Account Details -->
+    <fieldset>
+      <legend>Account Details</legend>
+
+      <!-- Q17 — id="box" -->
+      <label>Username *</label>
+      <input type="text" id="box" name="uname" required placeholder="@janedoe">
+
+      <label>Password *</label>
+      <input type="password" id="password" name="password" required placeholder="Min. 8 characters">
+
+      <!-- Q3 — number min=1 max=10 -->
+      <label>Rate your web skills (1–10) *</label>
+      <input type="number" id="rating" name="rating" min="1" max="10" required placeholder="e.g. 7">
+    </fieldset>
+
+    <!-- Q18 — .item class -->
+    <p class="item">* All fields are mandatory</p>
+
+    <!-- Q6 — hidden element -->
+    <span class="hidden-note">Hidden text</span>
+
+    <!-- Q12, Q13, Q14, Q23 -->
+    <label>Preview Name</label>
+    <div class="preview-row">
+      <input type="text" id="name" placeholder="Type your name">
+      <!-- Q14 — onclick -->
+      <button type="button" id="previewBtn" onclick="showName()">Preview</button>
+    </div>
+    <!-- Q13 — display name here -->
+    <p id="demo"></p>
+
+    <!-- Q21 — required checkbox -->
+    <div class="checkbox-row">
+      <input type="checkbox" id="agree" required>
+      <label for="agree">I agree to the
+        <!-- Q5 — target="_blank" -->
+        <a href="https://example.com/terms" target="_blank">Terms &amp; Conditions</a>
+      </label>
+    </div>
+
+    <!-- Q8 — hover color change in CSS -->
+    <button type="submit" id="submitBtn">Register</button>
+
+    <!-- Q22 — flexbox centered -->
+    <div class="success-msg" id="successMsg">✓ Registration Successful!</div>
+
+    <!-- Q7 — 200px centered -->
+    <p class="centered-hint">Your data is safe with us.</p>
+
+  </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

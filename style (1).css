@@ -1,0 +1,49 @@
+/* style.css — Q6,Q7,Q8,Q9,Q17,Q18,Q22 */
+
+/* Q22 — flexbox center body */
+body { font-family: Arial, sans-serif; background: #f0f0f0; display: flex; justify-content: center; align-items: center; min-height: 100vh; margin: 0; }
+
+.container { background: white; padding: 2rem; border-radius: 8px; width: 100%; max-width: 480px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+
+h2 { margin-bottom: 1rem; color: #333; }
+
+fieldset { border: 1px solid #ccc; border-radius: 6px; padding: 1rem; margin-bottom: 1rem; }
+legend { font-weight: bold; color: #555; padding: 0 0.4rem; }
+
+label { display: block; font-size: 0.85rem; margin: 0.6rem 0 0.2rem; color: #444; }
+
+input[type="text"], input[type="email"], input[type="number"], input[type="password"] {
+  width: 100%; padding: 0.5rem 0.7rem; border: 1px solid #ccc;
+  border-radius: 4px; font-size: 0.95rem; outline: none; box-sizing: border-box;
+}
+input:focus { border-color: #4a90e2; }
+
+/* Q17 — id="box" */ #box { border: 1px solid black; }
+/* Q9 — bold + uppercase */ .section-note { font-weight: bold; text-transform: uppercase; font-size: 0.7rem; color: #888; }
+/* Q18 — .item = red */ .item { color: red; font-size: 0.8rem; margin: 0.5rem 0; }
+/* Q6 — hide */ .hidden-note { display: none; }
+
+.radio-group { display: flex; gap: 1rem; margin: 0.4rem 0; }
+.radio-group label { display: inline; font-size: 0.9rem; margin: 0; }
+
+.preview-row { display: flex; gap: 0.5rem; }
+.preview-row input { flex: 1; }
+
+#previewBtn { padding: 0.5rem 0.9rem; border: 1px solid #ccc; border-radius: 4px; background: #f5f5f5; cursor: pointer; font-size: 0.85rem; }
+/* Q8 — hover color */ #previewBtn:hover { background-color: green; color: white; }
+
+#demo { font-size: 0.85rem; color: #4a90e2; min-height: 1.2em; margin: 0.3rem 0; }
+
+.checkbox-row { display: flex; align-items: center; gap: 0.5rem; margin: 0.8rem 0; font-size: 0.875rem; }
+.checkbox-row label { display: inline; margin: 0; }
+.checkbox-row a { color: #4a90e2; }
+
+button[type="submit"] { width: 100%; padding: 0.7rem; background: #333; color: white; border: none; border-radius: 4px; font-size: 1rem; cursor: pointer; margin-top: 0.5rem; }
+/* Q8 — hover color */ button[type="submit"]:hover { background-color: green; }
+
+/* Q22 — flex centered success */ .success-msg { display: none; justify-content: center; align-items: center; margin-top: 0.8rem; padding: 0.6rem; background: #e6f4ea; border: 1px solid #a8d5b5; border-radius: 4px; color: #2e7d42; font-size: 0.9rem; }
+
+/* Q7 — 200px centered */ .centered-hint { width: 200px; margin: 0.8rem auto 0; text-align: center; font-size: 0.75rem; color: #aaa; }
+
+progress { width: 100%; height: 8px; margin-top: 0.3rem; }
+
